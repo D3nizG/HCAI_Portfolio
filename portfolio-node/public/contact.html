@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Contact</title>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="contact">
+      <h2 class="section-title">Chatbot</h2>
+
+      <section id="upload">
+      <h2>Upload Document</h2>
+      <input type="file" id="document-upload" accept=".pdf,.txt">
+      <button id="upload-btn">Upload</button>
+
+      <h3>Uploaded Documents</h3>
+      <ul id="documents-list"></ul>
+      </section>
+
+      <div id="retrieval-selector">
+        <label for="retrieval-method">Retrieval Method:</label>
+        <select id="retrieval-method">
+          <option value="semantic">Semantic (Embeddings)</option>
+          <option value="tfidf">TF-IDF (Keyword)</option>
+        </select>
+      </div>
+
+      <form id="contact-form">
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+
+        <button type="submit" class="btn" id="submit">Submit</button>
+      </form>
+
+      <div id="response"></div>
+      <div id="evidence"></div>
+      <div id="confidence"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+.env
+.DS_Store
+/node_modules
+/portfolio-node/node_modules
+/portfolio-node/.env
+/portfolio-node/.gitignore
+/portfolio-node/uploads/
